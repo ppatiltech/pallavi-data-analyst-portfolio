@@ -42,7 +42,7 @@
     <section class="hero section container" id="home">
       <div class="hero-copy">
         <div class="eyebrow"><span class="status-dot"></span> OPEN TO ENTRY-LEVEL OPPORTUNITIES</div>
-        <p class="hello">Hello, I'm</p>
+        <p class="hello"> Hello,I'm</p>
         <h1>Pallavi Babaso<br><span class="gradient-text">Patil.</span></h1>
         <h2 class="hero-role"><span id="typedRole">Data Analyst</span><span class="cursor">|</span></h2>
         <p class="hero-intro">I turn raw data into clear insights and useful business decisions through thoughtful analysis, interactive dashboards and data storytelling.</p>
@@ -559,7 +559,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
 
 
             <!-- CONTACT FORM -->
-            <form class="contact-form reveal" id="contactForm">
+             <form class="contact-form reveal"
+      id="contactForm"
+      action="https://formspree.io/f/YOUR_FORM_ID"
+      method="POST">
+            <!-- <form class="contact-form reveal" id="contactForm"> -->
 
                 <h3>Send a message</h3>
 
@@ -600,11 +604,15 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
                               required></textarea>
                 </div>
 
-                <button class="btn btn-primary form-submit"
+                <!-- <button class="btn btn-primary form-submit"
                         type="submit">
                     Check message <span>↗</span>
-                </button>
-
+                </button> -->
+                <button class="btn btn-primary form-submit"
+        type="submit"
+        id="submitBtn">
+    Send Message <span>↗</span>
+</button>
                 <p class="form-feedback"
                    id="formFeedback"
                    role="status"
